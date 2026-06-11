@@ -66,9 +66,14 @@
 
     <h3>3.2 Inhalte &amp; soziale Aktivität</h3>
     <p>
-      Deine Empfehlungen (Titel, Sterne, Notiz, Tags, ggf. Link/Foto), Kommentare, „Gefällt mir",
-      gespeicherte Tipps sowie wem du folgst. Sichtbarkeit steuerst du je Tipp selbst
-      (öffentlich, nur Freunde, nur du, oder ein privater Kreis ausgewählter Personen). Zweck:
+      Deine Empfehlungen (Titel, Sterne, Notiz, Tags, ggf. Link/Foto), Kommentare,
+      <strong>Emoji-Reaktionen</strong>, Fragen an die Community, gespeicherte Tipps sowie wem du
+      folgst. In privat geteilten Empfehlungen („nur für bestimmte Freunde") kannst du mit dem
+      ausgewählten Kreis <strong>Nachrichten</strong> austauschen — diese werden gespeichert und
+      sind ausschließlich für die Mitglieder des jeweiligen Kreises sichtbar. Sichtbarkeit steuerst
+      du je Tipp selbst (öffentlich, nur Freunde, nur du, oder ein privater Kreis ausgewählter
+      Personen). Dein Profil zeigt zudem eine „Sammlung" der erhaltenen Reaktionen als
+      <strong>aggregierte Emoji-Zähler</strong> (ohne Angabe einzelner Personen). Zweck:
       Kernfunktion der App. Rechtsgrundlage: Vertragserfüllung
       (Art.&nbsp;6&nbsp;Abs.&nbsp;1&nbsp;lit.&nbsp;b DSGVO).
     </p>
@@ -96,16 +101,35 @@
       einem sicheren, funktionierenden Dienst (Art.&nbsp;6&nbsp;Abs.&nbsp;1&nbsp;lit.&nbsp;f DSGVO).
     </p>
 
+    <h3>3.6 Push-Benachrichtigungen (optional)</h3>
+    <p>
+      Wenn du Mitteilungen erlaubst, verarbeiten wir einen gerätebezogenen
+      <strong>Push-Token</strong>, um dir Benachrichtigungen zu senden (z.&nbsp;B. neue Reaktion,
+      Nachricht oder Antwort auf deine Frage). Der Versand läuft über den Expo-Push-Dienst sowie
+      <strong>Apple Push Notification service (APNs)</strong> und – auf Android –
+      <strong>Google Firebase Cloud Messaging (FCM)</strong>. Du kannst Push jederzeit in den
+      Einstellungen deines Geräts deaktivieren. Rechtsgrundlage: Einwilligung
+      (Art.&nbsp;6&nbsp;Abs.&nbsp;1&nbsp;lit.&nbsp;a DSGVO).
+    </p>
+
     <h2>4. Dienstleister (Auftragsverarbeiter)</h2>
     <p>Wir nutzen sorgfältig ausgewählte Dienste, um die App zu betreiben:</p>
     <ul>
       <li><strong>Supabase</strong> – Datenbank, Anmeldung (Auth) und Datei-Speicher (Profil-/Tipp-Fotos).
-        Hier werden die oben genannten Konto- und Inhaltsdaten gespeichert.</li>
-      <li><strong>Expo / EAS</strong> – Auslieferung der App und Over-the-Air-Updates (technische
-        Update-Informationen).</li>
-      <li><strong>Apple TestFlight</strong> – Verteilung der iOS-Beta; Apple kann dabei Absturz- und
-        Nutzungsdaten gemäß Apples Datenschutzrichtlinie erheben.</li>
+        Hier werden die oben genannten Konto- und Inhaltsdaten gespeichert. Hosting in der
+        <strong>EU (Frankfurt, eu-central-1)</strong>.</li>
+      <li><strong>Expo / EAS</strong> – Auslieferung der App, Over-the-Air-Updates und Versand von
+        Push-Benachrichtigungen.</li>
+      <li><strong>Apple</strong> – Verteilung der iOS-Beta über TestFlight (Apple kann dabei Absturz-
+        und Nutzungsdaten gemäß Apples Datenschutzrichtlinie erheben) sowie Push-Zustellung via APNs.</li>
+      <li><strong>Google</strong> – Push-Zustellung auf Android via Firebase Cloud Messaging (FCM).</li>
     </ul>
+    <p>
+      Die bei Supabase gespeicherten Konto-, Inhalts- und Kontaktdaten verbleiben in der EU.
+      Für die <strong>Push-Zustellung</strong> werden Geräte-Tokens an Dienste in den
+      <strong>USA</strong> (Apple, Google, Expo) übermittelt; diese Übermittlung erfolgt auf
+      Grundlage geeigneter Garantien (EU-Standardvertragsklauseln bzw. Angemessenheitsbeschluss).
+    </p>
 
     <h2>5. Speicherdauer &amp; Löschung</h2>
     <p>
